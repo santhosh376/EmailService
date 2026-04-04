@@ -16,7 +16,7 @@ This repository contains **only the consumer** (and SMTP sending). The **Kafka p
 
 The **userService** microservice is the **Kafka producer**: it publishes JSON payloads to **`user_signedIn`** using the same shape as `EmailDto` (see example below). To run the full flow you need Kafka, a running userService (or any producer that matches this contract), and this EmailService consumer.
 userService microservice link:
-[User Service Authorization](https://github.com/santhosh376/userServiceAuthorization)
+[User Service](https://github.com/santhosh376/userService)
 
 
 ## Stack
